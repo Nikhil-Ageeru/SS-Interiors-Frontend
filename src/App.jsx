@@ -19,6 +19,27 @@ import DecorationArt from './pages/Services/DecorationArt';
 import Header from './components/Header'
 import Footer from './components/Footer'
 
+const PageReloadGuard = () => {
+  const location = useLocation();
+
+  useEffect(() => {
+    const reloaded = sessionStorage.getItem("homeReloaded");
+
+    if (location.pathname === "/") {
+      if (!reloaded) {
+        sessionStorage.setItem("homeReloaded", "true");
+        window.location.reload();
+      }
+    } else {
+      // 🔥 user left home → allow reload next time
+      sessionStorage.removeItem("homeReloaded");
+    }
+
+  }, [location.pathname]);
+
+  return null;
+};
+
 
 function App() {
   const location = useLocation();
@@ -29,6 +50,7 @@ function App() {
 
   return (
     <>
+      <PageReloadGuard />
       <div className="page ttm-bgcolor-grey">
         <Header />
 
@@ -51,6 +73,9 @@ function App() {
 
         </Routes>
         <Footer />
+        <a id="totop" href="#">
+          <i className="fa fa-angle-up"></i>
+        </a>
       </div>
 
     </>

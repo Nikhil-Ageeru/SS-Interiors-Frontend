@@ -1,7 +1,9 @@
-import React from 'react'
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom'
 
 const Slider = () => {
+
+
   return (
     <div className="ttm-rev_slider-wide">
       {/* START homemainclassicslider REVOLUTION SLIDER 6.1.8 */}
