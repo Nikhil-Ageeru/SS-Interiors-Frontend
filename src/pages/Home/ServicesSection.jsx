@@ -61,7 +61,7 @@ const ServicesSection = () => {
                       </div>
                     </div>
 
-                    
+
 
                     {/* Furniture */}
                     <div className="featured-imagebox featured-imagebox-portfolio style1">
@@ -88,7 +88,7 @@ const ServicesSection = () => {
                       </div>
                     </div>
 
-{/* Wallpapers */}
+                    {/* Wallpapers */}
                     <div className="featured-imagebox featured-imagebox-portfolio style1 active">
                       <div className="featured-thumbnail">
                         <Link to="/services/wallpapers">
@@ -115,7 +115,7 @@ const ServicesSection = () => {
                       </div>
                     </div>
 
-                    
+
                     {/* Lighting */}
                     <div className="featured-imagebox featured-imagebox-portfolio style1">
                       <div className="featured-thumbnail">

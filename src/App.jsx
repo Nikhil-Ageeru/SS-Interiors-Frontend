@@ -23,6 +23,8 @@ import Wallpapers from './pages/Services/Wallpapers';
 import Furniture from './pages/Services/Furniture';
 import Lighting from './pages/Services/Lighting';
 
+
+
 const PageReloadGuard = () => {
   const location = useLocation();
 
