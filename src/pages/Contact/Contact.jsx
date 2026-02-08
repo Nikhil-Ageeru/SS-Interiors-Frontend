@@ -1,38 +1,9 @@
+import Breadcrumb from "../../components/Breadcrumb"
 
 const Contact = () => {
   return (
     <>
-      <div className="ttm-page-title-row">
-        <div className="ttm-page-title-row-inner">
-          <div className="container">
-            <div className="row align-items-center">
-              <div className="col-lg-12">
-                <div className="page-title-heading">
-                  <h2 className="title">Contact Us</h2>
-                </div>
-                <div className="breadcrumb-wrapper">
-                  <div className="container">
-                    <div className="breadcrumb-wrapper-inner">
-                      <span>
-                        <a
-                          title="Go to Delmont."
-                          href="index.html"
-                          className="home"
-                        >
-                          <i className="themifyicon ti-home" />
-                          &nbsp;&nbsp;Home
-                        </a>
-                      </span>
-                      <span className="ttm-bread-sep">&nbsp; / &nbsp;</span>
-                      <span>Contact Us</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+      <Breadcrumb title="Contact Us" />
       <div className="site-main">
         <section className="ttm-row pt-85 res-991-pt-45 pb-0 res-991-pb-0 clearfix">
           <div className="container">

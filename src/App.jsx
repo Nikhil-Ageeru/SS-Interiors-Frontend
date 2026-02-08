@@ -18,6 +18,10 @@ import DecorationArt from './pages/Services/DecorationArt';
 
 import Header from './components/Header'
 import Footer from './components/Footer'
+import CurtainsBlinds from './pages/Services/CurtainsBlinds';
+import Wallpapers from './pages/Services/Wallpapers';
+import Furniture from './pages/Services/Furniture';
+import Lighting from './pages/Services/Lighting';
 
 const PageReloadGuard = () => {
   const location = useLocation();
@@ -69,6 +73,10 @@ function App() {
           <Route path="/services/layouts" element={<Layouts />} />
           <Route path="/services/interior-design" element={<InteriorDesign />} />
           <Route path="/services/decoration-art" element={<DecorationArt />} />
+          <Route path="/services/curtains-blinds" element={<CurtainsBlinds />} />
+          <Route path="/services/wallpapers" element={<Wallpapers />} />
+          <Route path="/services/furniture" element={<Furniture />} />
+          <Route path="/services/lighting" element={<Lighting />} />
           {/* Services pages End */}
 
         </Routes>

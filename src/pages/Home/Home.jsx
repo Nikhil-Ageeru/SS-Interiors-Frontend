@@ -6,6 +6,7 @@ import ServicesSection from './ServicesSection'
 import ProjectSection from './ProjectSection'
 import CustomerSatisfaction from './CustomerSatisfaction'
 import Clients from './Clients'
+import AchivementsSection from '../../components/AchivementsSection'
 
 const Home = () => {
   return (
@@ -19,6 +20,7 @@ const Home = () => {
         {/* <Clients /> */}
         <CustomerSatisfaction />
         <Testimonials />
+        <AchivementsSection />
       </div>
     </>
   )

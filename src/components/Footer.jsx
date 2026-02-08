@@ -74,24 +74,24 @@ const Footer = () => {
 
                 <ul id="menu-footer-service-link" className="menu">
                   <li><Link to="/">Home</Link></li>
-                  <li><Link to="/services/architecture">Architecture</Link></li>
+                  <li><Link to="/services/curtains-blinds">Curtains</Link></li>
 
                   <li><Link to="/about">About Us</Link></li>
-                  <li><Link to="/services/interior-work">Interior Work</Link></li>
+                  <li><Link to="/services/curtains-blinds">Window Blinds</Link></li>
 
                   <li><Link to="/services">Services</Link></li>
-                  <li><Link to="/services/retail-designs">Retail Designs</Link></li>
+                  <li><Link to="/services/wallpapers">Designer Wallpapers</Link></li>
 
                   <li><Link to="/projects">Portfolio</Link></li>
-                  <li><Link to="/services/layouts">2D/3D Layouts</Link></li>
+                  <li><Link to="/services/furniture">Custom Furniture</Link></li>
 
-                  {/* <li><Link to="/blog">Latest News</Link></li> */}
-                  <li><Link to="#">Latest News</Link></li>
-                  <li><Link to="/services/interior-design">Interior Design</Link></li>
-
+                  {/* <li><Link to="#">Latest News</Link></li> */}
                   <li><Link to="/contact">Contact</Link></li>
-                  <li><Link to="/services/decoration-art">Decoration Art</Link></li>
+                  <li><Link to="/services/lighting">Lighting Design</Link></li>
+
                 </ul>
+
+
 
 
               </div>

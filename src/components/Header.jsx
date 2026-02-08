@@ -55,25 +55,20 @@ const Header = () => {
                           <Link to="/services" className="mega-menu-link">Services</Link>
 
                           <ul className="mega-submenu">
-                            <li className={path === "/services/architecture" ? "active" : ""}>
-                              <Link to="/services/architecture">Architecture</Link>
+                            <li className={path === "/services/curtains-blinds" ? "active" : ""}>
+                              <Link to="/services/curtains-blinds">Curtains & Window Blinds</Link>
                             </li>
-                            <li className={path === "/services/interior-work" ? "active" : ""}>
-                              <Link to="/services/interior-work">Interior Work</Link>
+                            <li className={path === "/services/wallpapers" ? "active" : ""}>
+                              <Link to="/services/wallpapers">Designer Wallpapers</Link>
                             </li>
-                            <li className={path === "/services/retail-designs" ? "active" : ""}>
-                              <Link to="/services/retail-designs">Retail Designs</Link>
+                            <li className={path === "/services/furniture" ? "active" : ""}>
+                              <Link to="/services/furniture">Custom Furniture</Link>
                             </li>
-                            <li className={path === "/services/layouts" ? "active" : ""}>
-                              <Link to="/services/layouts">2D/3D Layouts</Link>
-                            </li>
-                            <li className={path === "/services/interior-design" ? "active" : ""}>
-                              <Link to="/services/interior-design">Interior Design</Link>
-                            </li>
-                            <li className={path === "/services/decoration-art" ? "active" : ""}>
-                              <Link to="/services/decoration-art">Decoration Art</Link>
+                            <li className={path === "/services/lighting" ? "active" : ""}>
+                              <Link to="/services/lighting">Lighting Design</Link>
                             </li>
                           </ul>
+
                         </li>
 
                         <li className={`mega-menu-item ${path === "/projects" ? "active" : ""}`}>

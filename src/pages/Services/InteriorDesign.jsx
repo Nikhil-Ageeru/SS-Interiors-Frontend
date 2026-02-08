@@ -1,41 +1,12 @@
 import React from 'react'
 import ServicesContact from './ServicesContact'
 import ServicesMenu from './ServicesMenu'
+import Breadcrumb from '../../components/Breadcrumb'
 
 const InteriorDesign = () => {
   return (
     <>
-  <div className="ttm-page-title-row">
-    <div className="ttm-page-title-row-inner">
-      <div className="container">
-        <div className="row align-items-center">
-          <div className="col-lg-12">
-            <div className="page-title-heading">
-              <h2 className="title">Inter Design</h2>
-            </div>
-            <div className="breadcrumb-wrapper">
-              <div className="container">
-                <div className="breadcrumb-wrapper-inner">
-                  <span>
-                    <a
-                      title="Go to Delmont."
-                      href="index.html"
-                      className="home"
-                    >
-                      <i className="themifyicon ti-home" />
-                      &nbsp;&nbsp;Home
-                    </a>
-                  </span>
-                  <span className="ttm-bread-sep">&nbsp; / &nbsp;</span>
-                  <span>Inter Design</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <Breadcrumb title="Interior Design" />
   <div className="site-main">
     {/* sidebar */}
     <div className="ttm-row sidebar ttm-sidebar-left ttm-bgcolor-white clearfix">
