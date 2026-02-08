@@ -1,39 +1,11 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
+import Breadcrumb from '../../components/Breadcrumb'
 
 const Projects = () => {
   return (
     <>
-  <div className="ttm-page-title-row">
-    <div className="ttm-page-title-row-inner">
-      <div className="container">
-        <div className="row align-items-center">
-          <div className="col-lg-12">
-            <div className="page-title-heading">
-              <h2 className="title">Our Projects</h2>
-            </div>
-            <div className="breadcrumb-wrapper">
-              <div className="container">
-                <div className="breadcrumb-wrapper-inner">
-                  <span>
-                    <a
-                      title="Go to Delmont."
-                      href="index.html"
-                      className="home"
-                    >
-                      <i className="themifyicon ti-home" />
-                      &nbsp;&nbsp;Home
-                    </a>
-                  </span>
-                  <span className="ttm-bread-sep">&nbsp; / &nbsp;</span>
-                  <span>Our Projects</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <Breadcrumb title="Our Projects" />
   <div className="site-main">
     {/*grid-section*/}
     <section className="ttm-row grid-section clearfix">
@@ -281,13 +253,13 @@ const Projects = () => {
                 </div>
               </div>
               {/* section title end */}
-              <a
+              <Link
                 className="ttm-btn ttm-btn-size-md ttm-btn-shape-squar ttm-btn-style-fill ttm-icon-btn-right ttm-btn-color-skincolor mt-10"
-                href="contact-us.html"
+                to="/contact"
                 tabIndex={0}
               >
                 Get A Quote
-              </a>
+              </Link>
             </div>
           </div>
         </div>
