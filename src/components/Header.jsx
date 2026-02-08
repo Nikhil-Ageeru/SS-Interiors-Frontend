@@ -1,103 +1,114 @@
 import { Link, useLocation } from "react-router-dom";
+import { useEffect, useState } from "react";
 
 const Header = () => {
-
   const location = useLocation();
   const path = location.pathname;
 
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [location]);
+
+  const closeMenu = () => setMenuOpen(false);
+
   return (
     <header id="masthead" className="header ttm-header-style-01">
-      {/* site-header-menu */}
       <div id="site-header-menu" className="site-header-menu">
         <div className="site-header-menu-inner ttm-stickable-header">
           <div className="container">
             <div className="row">
               <div className="col-lg-12">
-                {/*site-navigation */}
                 <div className="site-navigation d-flex flex-row align-items-center justify-content-between">
-                  {/* site-branding */}
-                  <div className="site-branding ">
-                    <Link
-                      className="home-link"
-                      to="/"
-                      title="SS Interiors & Decors"
-                      rel="home"
-                    >
+
+                  {/* logo */}
+                  <div className="site-branding">
+                    <Link className="home-link" to="/" onClick={closeMenu}>
                       <img
                         id="logo-img"
                         width={167}
                         height={53}
                         className="img-fluid"
                         src="/assets/images/logo.png"
-                        alt="logo-img"
+                        alt="logo"
                       />
                     </Link>
                   </div>
-                  {/* site-branding end */}
+
                   <div className="d-flex flex-row">
-                    <div className="btn-show-menu-mobile menubar menubar--squeeze">
+                    {/* mobile button */}
+                    <div
+                      className={`btn-show-menu-mobile menubar menubar--squeeze ${menuOpen ? "is-active" : ""}`}
+                      onClick={() => setMenuOpen(!menuOpen)}
+                    >
                       <span className="menubar-box">
                         <span className="menubar-inner" />
                       </span>
                     </div>
+
                     {/* menu */}
-                    <nav className="main-menu menu-mobile" id="menu">
-                      <ul className="menu">
-                        <li className={`mega-menu-item ${path === "/" ? "active" : ""}`}>
-                          <Link to="/" className="mega-menu-link">Home</Link>
+                    <nav className={`main-menu menu-mobile ${menuOpen ? "show" : ""}`} id="menu">
+  <ul className="menu" onClick={closeMenu}>
+
+
+                        <li className="mega-menu-item">
+                          <Link to="/" onClick={closeMenu}>Home</Link>
                         </li>
 
-                        <li className={`mega-menu-item ${path === "/about" ? "active" : ""}`}>
-                          <Link to="/about" className="mega-menu-link">About Us</Link>
+                        <li className="mega-menu-item">
+                          <Link to="/about" onClick={closeMenu}>About Us</Link>
                         </li>
 
-                        <li className={`mega-menu-item ${path.startsWith("/services") ? "active" : ""}`}>
-                          <Link to="/services" className="mega-menu-link">Services</Link>
+                        <li className="mega-menu-item">
+                          <Link to="/services" className="mega-menu-link" onClick={closeMenu}>
+                            Services
+                          </Link>
 
                           <ul className="mega-submenu">
-                            <li className={path === "/services/curtains-blinds" ? "active" : ""}>
-                              <Link to="/services/curtains-blinds">Curtains & Window Blinds</Link>
+                            <li>
+                              <Link to="/services/curtains-blinds" onClick={closeMenu}>
+                                Curtains & Window Blinds
+                              </Link>
                             </li>
-                            <li className={path === "/services/wallpapers" ? "active" : ""}>
-                              <Link to="/services/wallpapers">Designer Wallpapers</Link>
+                            <li>
+                              <Link to="/services/wallpapers" onClick={closeMenu}>
+                                Designer Wallpapers
+                              </Link>
                             </li>
-                            <li className={path === "/services/furniture" ? "active" : ""}>
-                              <Link to="/services/furniture">Custom Furniture</Link>
+                            <li>
+                              <Link to="/services/furniture" onClick={closeMenu}>
+                                Custom Furniture
+                              </Link>
                             </li>
-                            <li className={path === "/services/lighting" ? "active" : ""}>
-                              <Link to="/services/lighting">Lighting Design</Link>
+                            <li>
+                              <Link to="/services/lighting" onClick={closeMenu}>
+                                Lighting Design
+                              </Link>
                             </li>
                           </ul>
-
                         </li>
 
-                        <li className={`mega-menu-item ${path === "/projects" ? "active" : ""}`}>
-                          <Link to="/projects" className="mega-menu-link">Projects</Link>
+                        <li className="mega-menu-item">
+                          <Link to="/projects" onClick={closeMenu}>Projects</Link>
                         </li>
 
-                        {/* <li className={`mega-menu-item ${path === "/blog" ? "active" : ""}`}>
-                          <Link to="/blog" className="mega-menu-link">Blog</Link>
-                        </li> */}
-
-                        <li className={`mega-menu-item ${path === "/contact" ? "active" : ""}`}>
-                          <Link to="/contact">Contact Us</Link>
+                        <li className="mega-menu-item">
+                          <Link to="/contact" onClick={closeMenu}>Contact Us</Link>
                         </li>
+
                       </ul>
                     </nav>
-                    {/* menu end */}
 
                   </div>
                 </div>
-                {/* site-navigation end*/}
               </div>
             </div>
           </div>
         </div>
       </div>
-      {/* site-header-menu end*/}
     </header>
+  );
+};
 
-  )
-}
-
-export default Header
+export default Header;
