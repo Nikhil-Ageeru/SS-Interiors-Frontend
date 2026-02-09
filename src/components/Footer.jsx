@@ -154,7 +154,7 @@ const Footer = () => {
           <div className="row copyright">
             <div className="col-lg-7 col-md-8">
               <p className="mb-0 res-991-pb-15">
-                Developed By  <a href="https://nikhil-ageeru.vercel.app/" target="_blank">Nikhil Shetty</a>
+                Developed By  <a href="https://www.instagram.com/s_h_i_v_a__19/" target="_blank">Shiva</a>
               </p>
             </div>
             <div className="col-lg-5 col-md-4">
